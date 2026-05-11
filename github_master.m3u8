@@ -1,0 +1,7 @@
+#EXTM3U
+#EXT-X-VERSION:3
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-group",LANGUAGE="hin",NAME="Hindi",DEFAULT=YES,AUTOSELECT=YES,URI="https://raw.githubusercontent.com/periodicban3/ffa4a8eb61ecb0dd/refs/heads/master/audio_0/github_playlist.m3u8?_cb=1778514382"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-group",LANGUAGE="tam",NAME="Tamil",DEFAULT=NO,AUTOSELECT=NO,URI="https://raw.githubusercontent.com/periodicban3/ffa4a8eb61ecb0dd/refs/heads/master/audio_1/github_playlist.m3u8?_cb=1778514382"
+#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-group",LANGUAGE="tel",NAME="Telugu",DEFAULT=NO,AUTOSELECT=NO,URI="https://raw.githubusercontent.com/periodicban3/ffa4a8eb61ecb0dd/refs/heads/master/audio_2/github_playlist.m3u8?_cb=1778514382"
+#EXT-X-STREAM-INF:BANDWIDTH=800000,RESOLUTION=768x576,AUDIO="audio-group"
+github_playlist.m3u8?_cb=1778514382
